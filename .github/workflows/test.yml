@@ -83,10 +83,6 @@ jobs:
     - name: Install dependencies
       run: uv sync --frozen
 
-    - name: Run safety check
-      run: uv run safety check --json --output safety-report.json
-      continue-on-error: true
-
     - name: Run bandit security scan
       run: uv run bandit -r vex/ -f json -o bandit-report.json
       continue-on-error: true

@@ -23,6 +23,7 @@ dependencies = [
     "requests==2.34.2",
     "rich>=13.8.1",
     "pytz>=2024.1",
+    "filelock==4.2.1",
 ]
 
 [dependency-groups]
@@ -38,7 +39,6 @@ dev = [
     "twine==7.0.0",
     "pkginfo==2.0",
     "bandit[toml]",
-    "safety",
 ]
 
 [project.scripts]
