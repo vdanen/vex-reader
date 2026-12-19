@@ -23,7 +23,6 @@ dependencies = [
     "requests==2.34.2",
     "rich>=13.8.1",
     "pytz>=2024.1",
-    "filelock==4.2.1",
 ]
 
 [dependency-groups]
