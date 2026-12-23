@@ -1101,7 +1101,7 @@ wheels = [
 
 [[package]]
 name = "vex-reader"
-version = "0.9.5.4"
+version = "0.9.5.5"
 source = { editable = "." }
 dependencies = [
     { name = "pytz" },
