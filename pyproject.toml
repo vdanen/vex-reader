@@ -1,6 +1,6 @@
 [project]
 name = "vex-reader"
-version = "0.9.5.4"
+version = "0.9.5.5"
 authors = [
   { name="Vincent Danen", email="vdanen@annvix.com" },
 ]
@@ -29,16 +29,15 @@ dependencies = [
 dev = [
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
-    "pytest-xdist==3.8.0",
-    "coverage==7.16.2",
-    "flake8==7.4.1",
-    "black==26.10.1",
+    "pytest-xdist==3.9.0",
+    "coverage==7.18.0",
+    "flake8==7.5.0",
+    "black==26.12.0",
     "isort==9.0.2",
     "build==1.6.1",
     "twine==7.0.0",
-    "pkginfo==1.13.3",
+    "pkginfo==2.0",
     "bandit[toml]",
-    "safety",
 ]
 
 [project.scripts]
